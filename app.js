@@ -9,13 +9,13 @@ const CONFIG = {
 // La API en vivo no siempre trae precio: lo completamos a mano por urlSlug
 // para que el precio se muestre siempre, venga la data de la API o del fallback.
 const PRICES = {
-  "crono-110-eco": 1449565,
-  "crono-110-full": 1600000,
-  "crono-125-tuning": 1600000,
+  "crono-110-eco": 1400000,
+  "crono-110-full": 1550000,
+  "crono-125-tuning": 1550000,
   "miracle-150": 2500000,
-  "stratus-150": 1850435,
+  "stratus-150": 1800000,
   "stratus-150-full": 2100000,
-  "sygnus-150": 2400000,
+  "sygnus-150": 2300000,
   "miracle-200": 2900000,
   "quasar-250": 5000000,
   "exotic-150": 2500000,

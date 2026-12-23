@@ -2,111 +2,189 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
+  <script>(function(){var p=location.pathname,n=p.replace(/\/index(\.html)?$/,"/").replace(/\.html$/,"");if(n.length>1)n=n.replace(/\/+$/,"");n=n.replace(/^\/nosotros$/,"/sucursales");if(n!==p)location.replace(n+location.search+location.hash);})();</script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ZuniKeller | Tu moto hoy</title>
-  <link rel="icon" type="image/png" href="motozuniIcono.png">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta name="description" content="ZuniKeller: motos Keller con crédito solo con tu DNI, retiro en el día y chapa incluida. La moto más económica del mercado.">
   <link rel="canonical" href="https://zunikeller.com/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="styles.css?v=20261223">
 </head>
 <body class="page-shell">
   <header class="site-header">
     <nav class="navbar">
-      <a class="brand" href="index.html"><img src="motozuniIcono.png" alt="Motozuni"></a>
-      <div class="menu">
-        <a href="index.html">Inicio</a>
-        <a href="modelos.html">Modelos</a>
-        <a href="nosotros.html">Nosotros</a>
-        <a href="credito.html#formulario">Saca tu crédito</a>
-        <a href="contacto.html#formulario">Contáctanos</a>
+      <a class="brand" href="/" aria-label="Motozuni, concesionario oficial Keller">
+        <img class="brand-mz" src="motozuniIcono.png" alt="Motozuni">
+        <span class="brand-sep" aria-hidden="true"></span>
+        <span class="brand-keller">
+          <span class="brand-kicker">Concesionario oficial</span>
+          <img class="brand-wordmark" src="keller-wordmark.png" alt="Keller">
+        </span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainMenu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="menu" id="mainMenu">
+        <div class="menu-item has-submenu">
+          <a href="/modelos" class="menu-parent">Modelos</a>
+          <button type="button" class="submenu-toggle" aria-expanded="false" aria-controls="submenuModelos" aria-label="Ver líneas de motos">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="submenu" id="submenuModelos">
+            <a href="/modelos?linea=CUB">Cub</a>
+            <a href="/modelos?linea=NAKED">Naked</a>
+            <a href="/modelos?linea=SCOOTER">Scooter</a>
+            <a href="/modelos?linea=ON%20OFF">On-Off</a>
+            <a href="/modelos" class="submenu-all">Ver todo el catálogo</a>
+          </div>
+        </div>
+        <span class="menu-sep" aria-hidden="true"></span>
+        <a href="/sucursales" class="menu-group-end">Sucursales</a>
+        <a href="/credito">Simulá tu crédito</a>
+        <a href="/contacto">Contactanos</a>
       </div>
     </nav>
   </header>
 
   <main>
-    <section class="hero-banner" id="heroCarousel">
-      <div class="hero-arrows">
-        <button class="hero-arrow" data-dir="-1" aria-label="Modelo anterior">&#8249;</button>
-        <button class="hero-arrow" data-dir="1" aria-label="Modelo siguiente">&#8250;</button>
-      </div>
-      <div class="hero-banner-inner">
-        <div class="hero-text">
-          <p class="hero-eyebrow">Motos con estilo y crédito simple</p>
-          <h1>La calle te espera. Estrena tu moto con ZuniKeller.</h1>
-          <p class="hero-sub">Comprá con solo tu DNI, retirá el mismo día y llevate la chapa incluida. Catálogo Keller completo, siempre actualizado.</p>
-          <div class="hero-actions">
-            <a class="button" href="modelos.html">Ver modelos</a>
-            <a class="link-button light" href="credito.html#formulario">Saca tu crédito</a>
-          </div>
-        </div>
-        <div class="hero-image-wrap">
-          <img class="hero-image" src="" alt="" hidden>
+    <section class="hero-video" id="heroVideo">
+      <video class="hero-video-media" autoplay muted loop playsinline preload="metadata" data-poster-desktop="videos/hero-inicio-poster.jpg" data-poster-mobile="videos/hero-inicio-poster-mobile.jpg" data-src-desktop="videos/hero-inicio.mp4" data-src-mobile="videos/hero-inicio-mobile.mp4" aria-hidden="true"></video>
+      <div class="hero-video-overlay" aria-hidden="true"></div>
+      <div class="hero-video-content">
+        <h1>La calle te espera</h1>
+        <p class="hero-sub">Estrená tu moto con ZuniKeller. Comprá solo con tu DNI, retirá el mismo día y llevate la chapa incluida.</p>
+        <div class="hero-actions">
+          <a class="button" href="/modelos">Ver modelos</a>
+          <a class="link-button light" href="/credito#formulario">Simulá tu crédito</a>
         </div>
       </div>
-      <div class="hero-dots"></div>
+      <a class="hero-scroll" href="#destacados">Deslizá</a>
     </section>
 
-    <section class="section benefits" id="beneficios">
+    <section class="section lines-section" id="lineas">
+      <a id="destacados" class="anchor-target" aria-hidden="true"></a>
+      <div class="section-inner">
+        <div class="section-heading lines-heading">
+          <span class="section-kicker"></span>
+          <h2>Elegí tu terreno</h2>
+          <p>Cuatro líneas Keller, una para cada forma de andar. Pasá por cada una y descubrí sus modelos.</p>
+        </div>
+        <div class="lines" id="linesAccordion">
+          <div class="line-panel is-active" style="--line-img: url('img/lineas/cub.jpg')">
+            <a class="line-link" href="/modelos?linea=CUB" aria-label="Ver modelos de la línea Cub"></a>
+            <span class="line-bg" aria-hidden="true"></span>
+            <span class="line-body">
+              <span class="line-kicker">Línea</span>
+              <span class="line-name">Cub</span>
+              <span class="line-detail">
+                <span class="line-desc">Para la ciudad de todos los días: liviana, económica y lista para el trabajo.</span>
+                <span class="line-models"><a class="line-model" href="/modelos/crono-110-eco">Crono 110 Eco</a><a class="line-model" href="/modelos/crono-110-full">Crono 110 Full</a><a class="line-model" href="/modelos/crono-125-tuning">Crono 125 Tuning</a></span>
+                <span class="line-cta">Ver modelos</span>
+              </span>
+            </span>
+          </div>
+          <div class="line-panel" style="--line-img: url('img/lineas/naked.jpg')">
+            <a class="line-link" href="/modelos?linea=NAKED" aria-label="Ver modelos de la línea Naked"></a>
+            <span class="line-bg" aria-hidden="true"></span>
+            <span class="line-body">
+              <span class="line-kicker">Línea</span>
+              <span class="line-name">Naked</span>
+              <span class="line-detail">
+                <span class="line-desc">Para la calle con actitud: diseño deportivo y respuesta ágil entre el tránsito.</span>
+                <span class="line-models"><a class="line-model" href="/modelos/stratus-150">Stratus 150</a><a class="line-model" href="/modelos/stratus-150-full">Stratus 150 Full</a></span>
+                <span class="line-cta">Ver modelos</span>
+              </span>
+            </span>
+          </div>
+          <div class="line-panel" style="--line-img: url('img/lineas/scooter.jpg')">
+            <a class="line-link" href="/modelos?linea=SCOOTER" aria-label="Ver modelos de la línea Scooter"></a>
+            <span class="line-bg" aria-hidden="true"></span>
+            <span class="line-body">
+              <span class="line-kicker">Línea</span>
+              <span class="line-name">Scooter</span>
+              <span class="line-detail">
+                <span class="line-desc">Para moverte cómodo: automática, con baúl y pensada para la avenida.</span>
+                <span class="line-models"><a class="line-model" href="/modelos/sygnus-150">Sygnus 150</a><a class="line-model" href="/modelos#exotic-150">Exotic 150</a></span>
+                <span class="line-cta">Ver modelos</span>
+              </span>
+            </span>
+          </div>
+          <div class="line-panel" style="--line-img: url('img/lineas/on-off.jpg')">
+            <a class="line-link" href="/modelos?linea=ON%20OFF" aria-label="Ver modelos de la línea On-Off"></a>
+            <span class="line-bg" aria-hidden="true"></span>
+            <span class="line-body">
+              <span class="line-kicker">Línea</span>
+              <span class="line-name">On-Off</span>
+              <span class="line-detail">
+                <span class="line-desc">Para la ruta y el camino de tierra: suspensión alta y motor para salir de la ciudad.</span>
+                <span class="line-models"><a class="line-model" href="/modelos/miracle-150">Miracle 150</a><a class="line-model" href="/modelos/miracle-200">Miracle 200</a><a class="line-model" href="/modelos/quasar-250">Quasar 250</a></span>
+                <span class="line-cta">Ver modelos</span>
+              </span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section why" id="beneficios">
       <div class="section-heading">
         <span class="section-kicker"></span>
         <h2>¿Por qué elegir ZuniKeller?</h2>
-        <p>Compra rápida, segura y llena de valor: la moto más económica del mercado con la mejor atención.</p>
+        <p>Compra rápida, segura y sin vueltas: las motos más económicas del mercado, con la mejor atención y una financiación que se adapta a vos.</p>
       </div>
-      <div class="benefits-grid">
-        <div class="benefit-card">
-          <div class="benefit-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"></rect><circle cx="8" cy="12" r="2"></circle><line x1="14" y1="9" x2="19" y2="9"></line><line x1="14" y1="13" x2="19" y2="13"></line><line x1="5" y1="16" x2="11" y2="16"></line></svg>
-          </div>
+      <ol class="why-list">
+        <li class="why-item">
+          <span class="why-num" aria-hidden="true">01</span>
           <h3>Sacala solo con tu DNI</h3>
           <p>Documentación simple y aprobación en minutos.</p>
-        </div>
-        <div class="benefit-card">
-          <div class="benefit-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><polyline points="12 7 12 12 16 14"></polyline></svg>
-          </div>
+        </li>
+        <li class="why-item">
+          <span class="why-num" aria-hidden="true">02</span>
           <h3>Retiro en el día</h3>
           <p>Confirmás tu compra y te la llevás en la misma jornada.</p>
-        </div>
-        <div class="benefit-card">
-          <div class="benefit-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v4a1 1 0 0 0 1 1h4"></path><path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2Z"></path><path d="m9 15 2 2 4-4"></path></svg>
-          </div>
+        </li>
+        <li class="why-item">
+          <span class="why-num" aria-hidden="true">03</span>
           <h3>Chapa incluida</h3>
           <p>Gestionamos todo el trámite para que arranques sin vueltas.</p>
-        </div>
-        <div class="benefit-card">
-          <div class="benefit-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m20.59 13.41-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82Z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg>
-          </div>
+        </li>
+        <li class="why-item">
+          <span class="why-num" aria-hidden="true">04</span>
           <h3>La más económica</h3>
           <p>Precios claros y la moto más competitiva del mercado.</p>
-        </div>
-      </div>
+        </li>
+      </ol>
     </section>
 
-    <section class="section section-dark" id="acerca">
-      <div class="section-inner">
-        <div class="section-heading">
-          <span class="section-kicker"></span>
-          <h2>Todo lo que necesitás en un solo lugar</h2>
-          <p>Modelos, financiación y una experiencia clara para llevarte tu próxima moto.</p>
+    <section class="trust" id="nosotros">
+      <div class="trust-inner">
+        <div class="trust-intro">
+          <span class="trust-eyebrow">Nosotros</span>
+          <h2>Un concesionario de confianza</h2>
+          <p>ZuniKeller forma parte de la red Motozuni. Vendemos motos Keller con financiación simple, patentamiento gestionado y sucursales cerca de donde vivís.</p>
+          <a class="button" href="/sucursales">Ver sucursales</a>
         </div>
-        <div class="cards grid-3">
-          <article class="card">
-            <h3>Modelos para cada estilo</h3>
-            <p>Desde urbano a aventura: catálogo Keller completo con ficha técnica real.</p>
-          </article>
-          <article class="card">
+        <div class="trust-stats">
+          <a class="trust-stat trust-stat-main" href="/sucursales" aria-label="Ver las 22 sucursales">
+            <span class="trust-figure">22</span>
+            <span class="trust-label">Sucursales <span class="trust-arrow" aria-hidden="true"></span></span>
+            <p>Presencia en CABA, GBA Norte, Sur, Oeste, La Plata y Campana.</p>
+          </a>
+          <div class="trust-stat">
             <h3>Financiación rápida</h3>
             <p>Planes de crédito accesibles con cuotas pensadas para tu bolsillo.</p>
-          </article>
-          <article class="card">
-            <h3>Atención directa</h3>
-            <p>Consultanos por WhatsApp o llamada, siempre a un clic de distancia.</p>
-          </article>
+          </div>
+          <div class="trust-stat">
+            <h3>Postventa y repuestos</h3>
+            <p>Acompañamiento después de la compra en toda la red, no solo en el local donde compraste.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -115,14 +193,14 @@
   <footer class="footer">
     <div class="footer-inner">
       <small>© 2026 ZuniKeller. Diseño moderno y atención humana.</small>
-      <small>Enlace rápido a <a href="modelos.html">modelos</a>, <a href="credito.html#formulario">crédito</a> y <a href="contacto.html#formulario">contacto</a>.</small>
+      <small>Enlace rápido a <a href="/modelos">modelos</a>, <a href="/credito">crédito</a> y <a href="/contacto">contacto</a>.</small>
     </div>
   </footer>
 
   <div class="fixed-actions">
     <a href="#" target="_blank" rel="noopener" data-whatsapp-link data-whatsapp-message="Quiero más información." title="WhatsApp" aria-label="WhatsApp"><svg viewBox="0 0 448 512" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.4-16.2-53.6-28.9-75-65.6-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"></path></svg></a>
-    <a href="#" data-call-link title="Llamar">📞</a>
+    <a href="#" class="call-fab" data-call-link title="Llamar" aria-label="Llamar"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg></a>
   </div>
-  <script src="app.js"></script>
+  <script src="app.js?v=20261223"></script>
 </body>
 </html>

@@ -2,67 +2,92 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
+  <script>(function(){var p=location.pathname,n=p.replace(/\/index(\.html)?$/,"/").replace(/\.html$/,"");if(n.length>1)n=n.replace(/\/+$/,"");n=n.replace(/^\/nosotros$/,"/sucursales");if(n!==p)location.replace(n+location.search+location.hash);})();</script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ZuniKeller | Modelos</title>
-  <link rel="icon" type="image/png" href="motozuniIcono.png">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta name="description" content="Catálogo completo de motos Keller: ficha técnica real (motor, autonomía, peso y más), crédito con DNI y entrega el mismo día en ZuniKeller.">
-  <link rel="canonical" href="https://zunikeller.com/modelos.html">
+  <link rel="canonical" href="https://zunikeller.com/modelos">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="styles.css?v=20261223">
 </head>
 <body class="page-shell">
   <header class="site-header">
     <nav class="navbar">
-      <a class="brand" href="index.html"><img src="motozuniIcono.png" alt="Motozuni"></a>
-      <div class="menu">
-        <a href="index.html">Inicio</a>
-        <a href="modelos.html">Modelos</a>
-        <a href="nosotros.html">Nosotros</a>
-        <a href="credito.html#formulario">Saca tu crédito</a>
-        <a href="contacto.html#formulario">Contáctanos</a>
+      <a class="brand" href="/" aria-label="Motozuni, concesionario oficial Keller">
+        <img class="brand-mz" src="motozuniIcono.png" alt="Motozuni">
+        <span class="brand-sep" aria-hidden="true"></span>
+        <span class="brand-keller">
+          <span class="brand-kicker">Concesionario oficial</span>
+          <img class="brand-wordmark" src="keller-wordmark.png" alt="Keller">
+        </span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainMenu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="menu" id="mainMenu">
+        <div class="menu-item has-submenu">
+          <a href="/modelos" class="menu-parent">Modelos</a>
+          <button type="button" class="submenu-toggle" aria-expanded="false" aria-controls="submenuModelos" aria-label="Ver líneas de motos">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="submenu" id="submenuModelos">
+            <a href="/modelos?linea=CUB">Cub</a>
+            <a href="/modelos?linea=NAKED">Naked</a>
+            <a href="/modelos?linea=SCOOTER">Scooter</a>
+            <a href="/modelos?linea=ON%20OFF">On-Off</a>
+            <a href="/modelos" class="submenu-all">Ver todo el catálogo</a>
+          </div>
+        </div>
+        <span class="menu-sep" aria-hidden="true"></span>
+        <a href="/sucursales" class="menu-group-end">Sucursales</a>
+        <a href="/credito">Simulá tu crédito</a>
+        <a href="/contacto">Contactanos</a>
       </div>
     </nav>
   </header>
 
   <main>
-    <section class="hero-banner hero-banner-static">
-      <div class="hero-banner-inner single">
-        <div class="hero-text">
-          <p class="hero-eyebrow">Catálogo exclusivo</p>
-          <h1>Modelos Keller con ficha técnica real, directo de fábrica.</h1>
-          <p class="hero-sub">Catálogo claro y actualizado, con el apoyo de nuestro equipo en cada paso para elegir tu próxima moto.</p>
-          <div class="hero-actions">
-            <a class="button" href="credito.html#formulario">Quiero crédito</a>
-            <a class="link-button light" href="contacto.html#formulario">Preguntar por stock</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <section class="section" id="catalogo">
-      <div class="section-heading">
-        <span class="section-kicker"></span>
-        <h2>Catálogo de motos Keller</h2>
-        <p>Todos los modelos Keller disponibles, con su ficha técnica completa y accesos directos a crédito y consulta por WhatsApp.</p>
+      <div class="catalog-head">
+        <div class="section-heading">
+          <span class="section-kicker"></span>
+          <h1 class="catalog-title" data-default="Catálogo de motos Keller">Catálogo de motos Keller</h1>
+          <p>Todos los modelos Keller disponibles, con su ficha técnica completa y accesos directos a crédito y consulta por WhatsApp.</p>
+        </div>
+        <div class="catalog-cta">
+          <a class="button" href="/credito#formulario">Simular crédito</a>
+          <a class="link-button" data-whatsapp-link data-whatsapp-message="Quiero consultar por el catálogo de motos Keller" href="#">Consultar por WhatsApp</a>
+        </div>
       </div>
 
       <div id="catalogList" class="catalog-wrapper">
         <div class="catalog-filters">
           <span class="catalog-count">10 modelos Keller</span>
-          <select class="catalog-select" aria-label="Filtrar por segmento">
-            <option value="Todos">Todos los segmentos</option><option value="CUB">CUB</option><option value="ON OFF">ON OFF</option><option value="NAKED">NAKED</option><option value="SCOOTER">SCOOTER</option>
-          </select>
+          <div class="catalog-segments" role="tablist" aria-label="Filtrar por línea">
+            <button type="button" role="tab" class="is-active" data-segment="Todos" aria-selected="true">Todas</button>
+            <button type="button" role="tab" data-segment="CUB" aria-selected="false">Cub</button>
+            <button type="button" role="tab" data-segment="NAKED" aria-selected="false">Naked</button>
+            <button type="button" role="tab" data-segment="SCOOTER" aria-selected="false">Scooter</button>
+            <button type="button" role="tab" data-segment="ON OFF" aria-selected="false">On-Off</button>
+          </div>
         </div>
         <div class="catalog-list">
         <article class="product-card">
-          <a class="product-media" href="modelos/crono-110-eco">
+          <a class="product-media" href="/modelos/crono-110-eco">
             <img src="https://i.ibb.co/hJyXwnyq/73e845f746dd.webp" alt="Moto Keller Crono 110 Eco Base Azul de perfil" loading="lazy">
             <span class="product-badge">CUB</span>
           </a>
           <div class="product-body">
-            <h3><a href="modelos/crono-110-eco">Keller Crono 110 Eco</a></h3>
+            <h3><a href="/modelos/crono-110-eco">Keller Crono 110 Eco</a></h3>
+            <button type="button" class="product-toggle" aria-expanded="false">Mostrar más</button>
+            <div class="product-extra" hidden="until-found">
             <p class="product-price"><span class="price-value">$1.400.000</span><span class="price-label">Precio de lista</span></p>
             <p class="product-desc">Keller Crono 110 Eco. Precio de la Keller Crono financiada. Cotizá online al mejor precio hoy.</p>
             <div class="meta">
@@ -71,20 +96,19 @@
               <span><strong>Autonomía:</strong> 180 km</span>
               <span><strong>Peso:</strong> 90 kg</span>
             </div>
-            <a class="product-link" href="modelos/crono-110-eco">Ver ficha técnica completa</a>
-          </div>
-          <div class="product-actions">
-            <a class="button" href="credito.html#formulario">Simular crédito</a>
-            <a class="link-button" data-whatsapp-link data-whatsapp-message="Quiero consultar por la Keller Crono 110 Eco" href="#">Consultar por WhatsApp</a>
+            </div>
+            <a class="product-link" href="/modelos/crono-110-eco">Ver ficha técnica completa</a>
           </div>
         </article>
         <article class="product-card">
-          <a class="product-media" href="modelos/crono-110-full">
+          <a class="product-media" href="/modelos/crono-110-full">
             <img src="https://i.ibb.co/tPZFFqd7/bd7f043a7aa1.webp" alt="Moto Keller Crono 110 Full Ad Azul de perfil" loading="lazy">
             <span class="product-badge">CUB</span>
           </a>
           <div class="product-body">
-            <h3><a href="modelos/crono-110-full">Keller Crono 110 Full</a></h3>
+            <h3><a href="/modelos/crono-110-full">Keller Crono 110 Full</a></h3>
+            <button type="button" class="product-toggle" aria-expanded="false">Mostrar más</button>
+            <div class="product-extra" hidden="until-found">
             <p class="product-price"><span class="price-value">$1.550.000</span><span class="price-label">Precio de lista</span></p>
             <p class="product-desc">Keller Crono 110 Full. Precio de la Keller Crono financiada. ¡Tu oportunidad de tenerla hoy!</p>
             <div class="meta">
@@ -93,20 +117,19 @@
               <span><strong>Autonomía:</strong> 180 km</span>
               <span><strong>Peso:</strong> 93 kg</span>
             </div>
-            <a class="product-link" href="modelos/crono-110-full">Ver ficha técnica completa</a>
-          </div>
-          <div class="product-actions">
-            <a class="button" href="credito.html#formulario">Simular crédito</a>
-            <a class="link-button" data-whatsapp-link data-whatsapp-message="Quiero consultar por la Keller Crono 110 Full" href="#">Consultar por WhatsApp</a>
+            </div>
+            <a class="product-link" href="/modelos/crono-110-full">Ver ficha técnica completa</a>
           </div>
         </article>
         <article class="product-card">
-          <a class="product-media" href="modelos/crono-125-tuning">
-            <img src="https://i.ibb.co/nNQ1dsDj/7d063aeb4d51.webp" alt="Moto Keller Crono Tunning 125 Rojo de perfil" loading="lazy">
+          <a class="product-media" href="/modelos/crono-125-tuning">
+            <img src="https://i.ibb.co/nNQ1dsDj/7d063aeb4d51.webp" alt="Moto Keller Crono Tuning 125 Rojo de perfil" loading="lazy">
             <span class="product-badge">CUB</span>
           </a>
           <div class="product-body">
-            <h3><a href="modelos/crono-125-tuning">Keller Crono 125 Tuning</a></h3>
+            <h3><a href="/modelos/crono-125-tuning">Keller Crono 125 Tuning</a></h3>
+            <button type="button" class="product-toggle" aria-expanded="false">Mostrar más</button>
+            <div class="product-extra" hidden="until-found">
             <p class="product-price"><span class="price-value">$1.550.000</span><span class="price-label">Precio de lista</span></p>
             <p class="product-desc">Keller Crono 125 Tuning. Precio de la Keller Crono financiada. Financiación a tu medida disponible.</p>
             <div class="meta">
@@ -115,20 +138,19 @@
               <span><strong>Autonomía:</strong> 160 km</span>
               <span><strong>Peso:</strong> 98 kg</span>
             </div>
-            <a class="product-link" href="modelos/crono-125-tuning">Ver ficha técnica completa</a>
-          </div>
-          <div class="product-actions">
-            <a class="button" href="credito.html#formulario">Simular crédito</a>
-            <a class="link-button" data-whatsapp-link data-whatsapp-message="Quiero consultar por la Keller Crono 125 Tuning" href="#">Consultar por WhatsApp</a>
+            </div>
+            <a class="product-link" href="/modelos/crono-125-tuning">Ver ficha técnica completa</a>
           </div>
         </article>
         <article class="product-card">
-          <a class="product-media" href="modelos/miracle-150">
+          <a class="product-media" href="/modelos/miracle-150">
             <img src="https://i.ibb.co/pmWHf4p/a77a96cbb9f3.webp" alt="Moto Keller Miracle 150 Azul de perfil" loading="lazy">
             <span class="product-badge">ON OFF</span>
           </a>
           <div class="product-body">
-            <h3><a href="modelos/miracle-150">Keller Miracle 150</a></h3>
+            <h3><a href="/modelos/miracle-150">Keller Miracle 150</a></h3>
+            <button type="button" class="product-toggle" aria-expanded="false">Mostrar más</button>
+            <div class="product-extra" hidden="until-found">
             <p class="product-price"><span class="price-value">$2.500.000</span><span class="price-label">Precio de lista</span></p>
             <p class="product-desc">Keller Miracle 150. Precio de la Keller Miracle financiada. Planes de pago exclusivos en cuotas.</p>
             <div class="meta">
@@ -137,20 +159,19 @@
               <span><strong>Autonomía:</strong> 450 km</span>
               <span><strong>Peso:</strong> 120 kg</span>
             </div>
-            <a class="product-link" href="modelos/miracle-150">Ver ficha técnica completa</a>
-          </div>
-          <div class="product-actions">
-            <a class="button" href="credito.html#formulario">Simular crédito</a>
-            <a class="link-button" data-whatsapp-link data-whatsapp-message="Quiero consultar por la Keller Miracle 150" href="#">Consultar por WhatsApp</a>
+            </div>
+            <a class="product-link" href="/modelos/miracle-150">Ver ficha técnica completa</a>
           </div>
         </article>
         <article class="product-card">
-          <a class="product-media" href="modelos/stratus-150">
+          <a class="product-media" href="/modelos/stratus-150">
             <img src="https://i.ibb.co/C5SPGPJ1/d632b238c284.webp" alt="Moto Keller Stratus 150 Base Rojo de perfil" loading="lazy">
             <span class="product-badge">NAKED</span>
           </a>
           <div class="product-body">
-            <h3><a href="modelos/stratus-150">Keller Stratus 150</a></h3>
+            <h3><a href="/modelos/stratus-150">Keller Stratus 150</a></h3>
+            <button type="button" class="product-toggle" aria-expanded="false">Mostrar más</button>
+            <div class="product-extra" hidden="until-found">
             <p class="product-price"><span class="price-value">$1.800.000</span><span class="price-label">Precio de lista</span></p>
             <p class="product-desc">Keller Stratus 150. Precio de la Keller Stratus financiada. Subite hoy pagando en cuotas.</p>
             <div class="meta">
@@ -159,20 +180,19 @@
               <span><strong>Autonomía:</strong> 400 km</span>
               <span><strong>Peso:</strong> 115 kg</span>
             </div>
-            <a class="product-link" href="modelos/stratus-150">Ver ficha técnica completa</a>
-          </div>
-          <div class="product-actions">
-            <a class="button" href="credito.html#formulario">Simular crédito</a>
-            <a class="link-button" data-whatsapp-link data-whatsapp-message="Quiero consultar por la Keller Stratus 150" href="#">Consultar por WhatsApp</a>
+            </div>
+            <a class="product-link" href="/modelos/stratus-150">Ver ficha técnica completa</a>
           </div>
         </article>
         <article class="product-card">
-          <a class="product-media" href="modelos/stratus-150-full">
+          <a class="product-media" href="/modelos/stratus-150-full">
             <img src="https://i.ibb.co/rKQ1nh37/c51695ec6d64.webp" alt="Moto Keller Stratus 150 Full Ad Negro de perfil" loading="lazy">
             <span class="product-badge">NAKED</span>
           </a>
           <div class="product-body">
-            <h3><a href="modelos/stratus-150-full">Keller Stratus 150 Full</a></h3>
+            <h3><a href="/modelos/stratus-150-full">Keller Stratus 150 Full</a></h3>
+            <button type="button" class="product-toggle" aria-expanded="false">Mostrar más</button>
+            <div class="product-extra" hidden="until-found">
             <p class="product-price"><span class="price-value">$2.100.000</span><span class="price-label">Precio de lista</span></p>
             <p class="product-desc">Keller Stratus 150 Full. Precio de la Keller Stratus financiada. Planes de pago exclusivos en cuotas.</p>
             <div class="meta">
@@ -181,42 +201,40 @@
               <span><strong>Autonomía:</strong> 400 km</span>
               <span><strong>Peso:</strong> 118 kg</span>
             </div>
-            <a class="product-link" href="modelos/stratus-150-full">Ver ficha técnica completa</a>
-          </div>
-          <div class="product-actions">
-            <a class="button" href="credito.html#formulario">Simular crédito</a>
-            <a class="link-button" data-whatsapp-link data-whatsapp-message="Quiero consultar por la Keller Stratus 150 Full" href="#">Consultar por WhatsApp</a>
+            </div>
+            <a class="product-link" href="/modelos/stratus-150-full">Ver ficha técnica completa</a>
           </div>
         </article>
         <article class="product-card">
-          <a class="product-media" href="modelos/sygnus-150">
+          <a class="product-media" href="/modelos/sygnus-150">
             <img src="https://i.ibb.co/350YQcSp/aad37c068c20.webp" alt="Moto Keller Sygnus 150 Blanco de perfil" loading="lazy">
             <span class="product-badge">SCOOTER</span>
           </a>
           <div class="product-body">
-            <h3><a href="modelos/sygnus-150">Keller Sygnus 150</a></h3>
+            <h3><a href="/modelos/sygnus-150">Keller Sygnus 150</a></h3>
+            <button type="button" class="product-toggle" aria-expanded="false">Mostrar más</button>
+            <div class="product-extra" hidden="until-found">
             <p class="product-price"><span class="price-value">$2.300.000</span><span class="price-label">Precio de lista</span></p>
             <p class="product-desc">Keller Sygnus 150. Precio de la Keller Sygnus financiada. Hacé tu consulta por WhatsApp hoy.</p>
             <div class="meta">
-              <span><strong>Motor:</strong> Monocilíndrico 4T (149.5 cc)</span>
+              <span><strong>Motor:</strong> Monocilíndrico 4T (149,5 cc)</span>
               <span><strong>Combustible:</strong> Nafta &middot; 6 L</span>
               <span><strong>Autonomía:</strong> 200 km</span>
               <span><strong>Peso:</strong> 110 kg</span>
             </div>
-            <a class="product-link" href="modelos/sygnus-150">Ver ficha técnica completa</a>
-          </div>
-          <div class="product-actions">
-            <a class="button" href="credito.html#formulario">Simular crédito</a>
-            <a class="link-button" data-whatsapp-link data-whatsapp-message="Quiero consultar por la Keller Sygnus 150" href="#">Consultar por WhatsApp</a>
+            </div>
+            <a class="product-link" href="/modelos/sygnus-150">Ver ficha técnica completa</a>
           </div>
         </article>
         <article class="product-card">
-          <a class="product-media" href="modelos/miracle-200">
+          <a class="product-media" href="/modelos/miracle-200">
             <img src="https://i.ibb.co/0yGs2dsn/7d749283ed43.webp" alt="Moto Keller Miracle 200 Azul de perfil" loading="lazy">
             <span class="product-badge">ON OFF</span>
           </a>
           <div class="product-body">
-            <h3><a href="modelos/miracle-200">Keller Miracle 200</a></h3>
+            <h3><a href="/modelos/miracle-200">Keller Miracle 200</a></h3>
+            <button type="button" class="product-toggle" aria-expanded="false">Mostrar más</button>
+            <div class="product-extra" hidden="until-found">
             <p class="product-price"><span class="price-value">$2.900.000</span><span class="price-label">Precio de lista</span></p>
             <p class="product-desc">Keller Miracle 200. Precio de la Keller Miracle financiada. Ficha técnica, precio y stock acá.</p>
             <div class="meta">
@@ -225,20 +243,19 @@
               <span><strong>Autonomía:</strong> 400 km</span>
               <span><strong>Peso:</strong> 130 kg</span>
             </div>
-            <a class="product-link" href="modelos/miracle-200">Ver ficha técnica completa</a>
-          </div>
-          <div class="product-actions">
-            <a class="button" href="credito.html#formulario">Simular crédito</a>
-            <a class="link-button" data-whatsapp-link data-whatsapp-message="Quiero consultar por la Keller Miracle 200" href="#">Consultar por WhatsApp</a>
+            </div>
+            <a class="product-link" href="/modelos/miracle-200">Ver ficha técnica completa</a>
           </div>
         </article>
         <article class="product-card">
-          <a class="product-media" href="modelos/quasar-250">
+          <a class="product-media" href="/modelos/quasar-250">
             <img src="https://i.ibb.co/G4RQxYf8/D-NQ-NP-2-X-687507-MLA105410353032-012026-F.webp" alt="Moto Keller Quasar 250 de perfil" loading="lazy">
             <span class="product-badge">ON OFF</span>
           </a>
           <div class="product-body">
-            <h3><a href="modelos/quasar-250">Keller Quasar 250</a></h3>
+            <h3><a href="/modelos/quasar-250">Keller Quasar 250</a></h3>
+            <button type="button" class="product-toggle" aria-expanded="false">Mostrar más</button>
+            <div class="product-extra" hidden="until-found">
             <p class="product-price"><span class="price-value">$5.000.000</span><span class="price-label">Precio de lista</span></p>
             <p class="product-desc">Keller Quasar 250. Precio de la Keller Quasar financiada. Stock disponible con entrega inmediata.</p>
             <div class="meta">
@@ -247,11 +264,8 @@
               <span><strong>Autonomía:</strong> 420 km</span>
               <span><strong>Peso:</strong> 123 kg</span>
             </div>
-            <a class="product-link" href="modelos/quasar-250">Ver ficha técnica completa</a>
-          </div>
-          <div class="product-actions">
-            <a class="button" href="credito.html#formulario">Simular crédito</a>
-            <a class="link-button" data-whatsapp-link data-whatsapp-message="Quiero consultar por la Keller Quasar 250" href="#">Consultar por WhatsApp</a>
+            </div>
+            <a class="product-link" href="/modelos/quasar-250">Ver ficha técnica completa</a>
           </div>
         </article>
         <article class="product-card" id="exotic-150">
@@ -261,6 +275,8 @@
           </div>
           <div class="product-body">
             <h3>Keller Exotic 150</h3>
+            <button type="button" class="product-toggle" aria-expanded="false">Mostrar más</button>
+            <div class="product-extra" hidden="until-found">
             <p class="product-price"><span class="price-value">$2.500.000</span><span class="price-label">Precio de lista</span></p>
             <p class="product-desc">Scooter urbano compacto de 150 cc con transmisión automática CVT, refrigeración por aire y alimentación por carburador. Destaca por su agilidad en tránsito pesado, bajo peso, llantas de 10 pulgadas y una propuesta de movilidad económica orientada al uso diario.</p>
             <div class="meta">
@@ -269,10 +285,7 @@
               <span><strong>Autonomía:</strong> 150 km</span>
               <span><strong>Peso:</strong> 105 kg</span>
             </div>
-          </div>
-          <div class="product-actions">
-            <a class="button" href="credito.html#formulario">Simular crédito</a>
-            <a class="link-button" data-whatsapp-link data-whatsapp-message="Quiero consultar por la Keller Exotic 150" href="#">Consultar por WhatsApp</a>
+            </div>
           </div>
         </article>
         </div>
@@ -289,7 +302,7 @@
 
   <div class="fixed-actions">
     <a href="#" target="_blank" rel="noopener" data-whatsapp-link data-whatsapp-message="Quiero consultar por el catálogo de motos" title="WhatsApp" aria-label="WhatsApp"><svg viewBox="0 0 448 512" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.4-16.2-53.6-28.9-75-65.6-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"></path></svg></a>
-    <a href="#" data-call-link title="Llamar">📞</a>
+    <a href="#" class="call-fab" data-call-link title="Llamar" aria-label="Llamar"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg></a>
   </div>
 
   <script type="application/ld+json">
@@ -297,8 +310,8 @@
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://zunikeller.com/index.html" },
-    { "@type": "ListItem", "position": 2, "name": "Modelos", "item": "https://zunikeller.com/modelos.html" }
+    { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://zunikeller.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Modelos", "item": "https://zunikeller.com/modelos" }
   ]
 }
   </script>
@@ -317,11 +330,11 @@
     { "@type": "ListItem", "position": 7, "item": { "@type": ["Product", "Motorcycle"], "name": "Keller Sygnus 150", "description": "Keller Sygnus 150. Precio de la Keller Sygnus financiada. Hacé tu consulta por WhatsApp hoy.", "sku": "100508", "brand": { "@type": "Brand", "name": "Keller" }, "vehicleEngine": { "@type": "EngineSpecification", "engineDisplacement": { "@type": "QuantitativeValue", "value": 149.5, "unitCode": "CMQ" }, "fuelType": "Nafta" }, "url": "https://zunikeller.com/modelos/sygnus-150", "image": "https://i.ibb.co/350YQcSp/aad37c068c20.webp", "weightTotal": { "@type": "QuantitativeValue", "value": 110, "unitCode": "KGM" }, "offers": { "@type": "Offer", "url": "https://zunikeller.com/modelos/sygnus-150", "price": "2300000", "priceCurrency": "ARS", "availability": "https://schema.org/InStock", "itemCondition": "https://schema.org/NewCondition", "seller": { "@type": "Organization", "name": "ZuniKeller" } } } },
     { "@type": "ListItem", "position": 8, "item": { "@type": ["Product", "Motorcycle"], "name": "Keller Miracle 200", "description": "Keller Miracle 200. Precio de la Keller Miracle financiada. Ficha técnica, precio y stock acá.", "sku": "100505", "brand": { "@type": "Brand", "name": "Keller" }, "vehicleEngine": { "@type": "EngineSpecification", "engineDisplacement": { "@type": "QuantitativeValue", "value": 197.0, "unitCode": "CMQ" }, "fuelType": "Nafta" }, "url": "https://zunikeller.com/modelos/miracle-200", "image": "https://i.ibb.co/0yGs2dsn/7d749283ed43.webp", "weightTotal": { "@type": "QuantitativeValue", "value": 130, "unitCode": "KGM" }, "offers": { "@type": "Offer", "url": "https://zunikeller.com/modelos/miracle-200", "price": "2900000", "priceCurrency": "ARS", "availability": "https://schema.org/InStock", "itemCondition": "https://schema.org/NewCondition", "seller": { "@type": "Organization", "name": "ZuniKeller" } } } },
     { "@type": "ListItem", "position": 9, "item": { "@type": ["Product", "Motorcycle"], "name": "Keller Quasar 250", "description": "Keller Quasar 250. Precio de la Keller Quasar financiada. Stock disponible con entrega inmediata.", "sku": "100509", "brand": { "@type": "Brand", "name": "Keller" }, "vehicleEngine": { "@type": "EngineSpecification", "engineDisplacement": { "@type": "QuantitativeValue", "value": 250.0, "unitCode": "CMQ" }, "fuelType": "Nafta" }, "url": "https://zunikeller.com/modelos/quasar-250", "image": "https://i.ibb.co/G4RQxYf8/D-NQ-NP-2-X-687507-MLA105410353032-012026-F.webp", "weightTotal": { "@type": "QuantitativeValue", "value": 123, "unitCode": "KGM" }, "offers": { "@type": "Offer", "url": "https://zunikeller.com/modelos/quasar-250", "price": "5000000", "priceCurrency": "ARS", "availability": "https://schema.org/InStock", "itemCondition": "https://schema.org/NewCondition", "seller": { "@type": "Organization", "name": "ZuniKeller" } } } },
-    { "@type": "ListItem", "position": 10, "item": { "@type": ["Product", "Motorcycle"], "name": "Keller Exotic 150", "description": "Scooter urbano compacto de 150 cc con transmisión automática CVT, refrigeración por aire y alimentación por carburador. Destaca por su agilidad en tránsito pesado, bajo peso, llantas de 10 pulgadas y una propuesta de movilidad económica orientada al uso diario.", "sku": "100510", "brand": { "@type": "Brand", "name": "Keller" }, "vehicleEngine": { "@type": "EngineSpecification", "engineDisplacement": { "@type": "QuantitativeValue", "value": 150.0, "unitCode": "CMQ" }, "fuelType": "Nafta" }, "url": "https://zunikeller.com/modelos.html#exotic-150", "image": "https://i.ibb.co/3yd3Lqgw/0aeee300-954b-4b68-a7be-368086658165.webp", "weightTotal": { "@type": "QuantitativeValue", "value": 105, "unitCode": "KGM" }, "offers": { "@type": "Offer", "url": "https://zunikeller.com/modelos.html#exotic-150", "price": "2500000", "priceCurrency": "ARS", "availability": "https://schema.org/InStock", "itemCondition": "https://schema.org/NewCondition", "seller": { "@type": "Organization", "name": "ZuniKeller" } } } }
+    { "@type": "ListItem", "position": 10, "item": { "@type": ["Product", "Motorcycle"], "name": "Keller Exotic 150", "description": "Scooter urbano compacto de 150 cc con transmisión automática CVT, refrigeración por aire y alimentación por carburador. Destaca por su agilidad en tránsito pesado, bajo peso, llantas de 10 pulgadas y una propuesta de movilidad económica orientada al uso diario.", "sku": "100510", "brand": { "@type": "Brand", "name": "Keller" }, "vehicleEngine": { "@type": "EngineSpecification", "engineDisplacement": { "@type": "QuantitativeValue", "value": 150.0, "unitCode": "CMQ" }, "fuelType": "Nafta" }, "url": "https://zunikeller.com/modelos#exotic-150", "image": "https://i.ibb.co/3yd3Lqgw/0aeee300-954b-4b68-a7be-368086658165.webp", "weightTotal": { "@type": "QuantitativeValue", "value": 105, "unitCode": "KGM" }, "offers": { "@type": "Offer", "url": "https://zunikeller.com/modelos#exotic-150", "price": "2500000", "priceCurrency": "ARS", "availability": "https://schema.org/InStock", "itemCondition": "https://schema.org/NewCondition", "seller": { "@type": "Organization", "name": "ZuniKeller" } } } }
   ]
 }
   </script>
 
-  <script src="app.js"></script>
+  <script src="app.js?v=20261223"></script>
 </body>
 </html>
